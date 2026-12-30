@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MISO | Skincare shop</title>
+  <meta name="description" content="MISO is a skincare shop offering curated Korean, Japanese, and global daily skincare essentials for gentle, simple routines.">
+  <meta property="og:title" content="MISO | Skincare shop">
+  <meta property="og:description" content="Curated skincare essentials for a calm, simple daily routine.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#263238">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 24'%3E%3Cpath d='M14 2C8.5 2 4 6.5 4 12c0 4.2 2.6 7.8 6.3 9.3C9.6 18.2 11 14 14 11c3 3 4.4 7.2 3.7 10.3C21.4 19.8 24 16.2 24 12c0-5.5-4.5-10-10-10Z' fill='%232E7D31'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="logo" href="#top" aria-label="MISO home">
+        <svg class="logo-mark" width="28" height="24" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+          <path d="M14 2C8.5 2 4 6.5 4 12c0 4.2 2.6 7.8 6.3 9.3C9.6 18.2 11 14 14 11c3 3 4.4 7.2 3.7 10.3C21.4 19.8 24 16.2 24 12c0-5.5-4.5-10-10-10Z" fill="#2E7D31"/>
+          <circle cx="14" cy="17" r="3" fill="#263238"/>
+        </svg>
+        <span>MISO</span>
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="links" aria-label="Primary">
+        <a href="#">Home</a>
+        <a href="#why">Why MISO</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#tips">Tips</a>
+        <button class="btn btn-nav" id="open-cart" type="button" aria-haspopup="dialog">Cart (<span id="count">0</span>) <span aria-hidden="true">&rarr;</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="silver hero-section">
+      <div class="wrap split hero-split">
+        <div class="hero-copy">
+          <h1>Daily skincare, <span>kept simple</span></h1>
+          <p class="lead">Korean, Japanese and global skincare curated for your everyday routine.</p>
+          <a class="btn" href="#products">Shop now</a>
+        </div>
+        <div class="hero-media">
+          <img src="images/purito-cream.webp" alt="Purito Daily Skincare Cream" width="497" height="760" fetchpriority="high">
+        </div>
+      </div>
+      <div class="hero-dots" aria-hidden="true">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <!-- Partner / Curated Brands Logos -->
+    <section class="brands-section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Curated Brands</h2>
+          <p>Authentic Korean, Japanese and global skincare favourites</p>
+        </div>
+        <ul class="brand-strip" aria-label="Featured skincare brands">
+          <li class="brand-item">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="6" y="6" width="10" height="10" rx="2" stroke="#4D4D4D" stroke-width="2"/><rect x="20" y="6" width="10" height="10" rx="5" stroke="#4D4D4D" stroke-width="2"/><rect x="6" y="20" width="10" height="10" rx="5" stroke="#4D4D4D" stroke-width="2"/><rect x="20" y="20" width="10" height="10" rx="2" stroke="#4D4D4D" stroke-width="2"/></svg>
+            <span>PURITO</span>
+          </li>
+          <li class="brand-item">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="18" cy="18" r="11" stroke="#4D4D4D" stroke-width="2"/><path d="M12 18c2-4 10-4 12 0-2 4-10 4-12 0Z" fill="#4D4D4D"/></svg>
+            <span>I'M FROM</span>
+          </li>
+          <li class="brand-item">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M8 24L18 8l10 16H8Z" stroke="#4D4D4D" stroke-width="2" stroke-linejoin="round"/><circle cx="18" cy="20" r="2.5" fill="#4D4D4D"/></svg>
+            <span>COSRX</span>
+          </li>
+          <li class="brand-item">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M18 7c6 0 11 5 11 11s-5 11-11 11S7 24 7 18" stroke="#4D4D4D" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="18" r="4" stroke="#4D4D4D" stroke-width="2"/></svg>
+            <span>HADA LABO</span>
+          </li>
+          <li class="brand-item">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M10 14h16M10 18h16M10 22h10" stroke="#4D4D4D" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>AVEENO</span>
+          </li>
+          <li class="brand-item">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="14" cy="18" r="6" stroke="#4D4D4D" stroke-width="2"/><circle cx="22" cy="18" r="6" stroke="#4D4D4D" stroke-width="2"/></svg>
+            <span>KLAIRS</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Three Cards: Why MISO -->
+    <section class="features-section" id="why">
+      <div class="wrap">
+        <div class="section-head narrow">
+          <h2>Gentle formulas for every skin type in one place</h2>
+          <p>Who is MISO made for?</p>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 5c-5 0-9 4-9 9 0 6 9 13 9 13s9-7 9-13c0-5-4-9-9-9Z" stroke="#2E7D31" stroke-width="2"/><circle cx="16" cy="14" r="3" stroke="#2E7D31" stroke-width="2"/></svg>
+            </div>
+            <h3>Clean<br>Ingredients</h3>
+            <p>Gentle, fragrance-conscious formulas designed for sensitive and everyday skin.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 6s-7 7.5-7 12.5a7 7 0 0 0 14 0C23 13.5 16 6 16 6Z" stroke="#2E7D31" stroke-width="2"/><path d="M13 20a3 3 0 0 0 3 2" stroke="#2E7D31" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Deep<br>Hydration</h3>
+            <p>Barrier-supporting moisture that keeps dry and combination skin soft all day.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="7" y="8" width="18" height="16" rx="3" stroke="#2E7D31" stroke-width="2"/><path d="M12 16l3 3 5-6" stroke="#2E7D31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Simple<br>Routine</h3>
+            <p>A focused edit of daily essentials you can layer effortlessly morning and night.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image + Text: About MISO -->
+    <section class="media-text-section" id="about">
+      <div class="wrap split-even">
+        <div class="media-frame">
+          <img src="images/mugwort.webp" alt="Calming mugwort skincare essence" width="760" height="760" loading="lazy">
+        </div>
+        <div class="text-col">
+          <h2>The calm behind a three-step daily routine</h2>
+          <p>We curate authentic Korean, Japanese and global skincare staples focused on barrier repair, soothing botanicals, and lightweight hydration. Instead of overwhelming shelves, MISO brings together proven formulas you can trust every day.</p>
+          <a class="btn" href="#products">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="silver stats-section">
+      <div class="wrap stats-layout">
+        <div class="stats-copy">
+          <h2>Helping daily routines <span>stay effortless</span></h2>
+          <p>We reached here with careful curation and trusted formulas</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-item"><div><strong>3</strong><span>Featured products</span></div></div>
+          <div class="stat-item"><div><strong>6</strong><span>Curated brands</span></div></div>
+          <div class="stat-item"><div><strong>3</strong><span>Routine essentials</span></div></div>
+          <div class="stat-item"><div><strong>1</strong><span>Simple daily routine</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image + Text: Routine Guide -->
+    <section class="media-text-section" id="routine">
+      <div class="wrap split-even">
+        <div class="media-frame">
+          <img src="images/oatcream.webp" alt="Oat barrier moisturising cream" width="470" height="470" loading="lazy">
+        </div>
+        <div class="text-col">
+          <h2>How to build a soothing morning and night routine</h2>
+          <p>Start with a gentle, non-stripping cleanser, follow with a calming essence or serum on damp skin, and seal in hydration with a barrier cream. Finish every morning with broad-spectrum sunscreen to protect your glow.</p>
+          <a class="btn" href="#products">Shop Essentials</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop Products Grid -->
+    <section class="products-section" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Our products</h2>
+          <p>Bestselling daily skincare essentials (Sample prices)</p>
+        </div>
+        <div class="grid-3">
+          <article class="product-card" data-id="purito-cream" data-name="Purito Cream" data-price="1200">
+            <img src="images/purito-cream.webp" alt="Purito cream products" width="497" height="760" loading="lazy">
+            <h3>Purito Cream</h3>
+            <p class="price"><span aria-label="1200 Bangladeshi taka">৳ 1,200</span></p>
+            <button class="btn add" type="button" aria-label="Add Purito Cream to cart">Add to cart</button>
+          </article>
+          <article class="product-card" data-id="mugwort" data-name="Mugwort" data-price="1100">
+            <img src="images/mugwort.webp" alt="Mugwort calming essence" width="760" height="760" loading="lazy">
+            <h3>Mugwort</h3>
+            <p class="price"><span aria-label="1100 Bangladeshi taka">৳ 1,100</span></p>
+            <button class="btn add" type="button" aria-label="Add Mugwort to cart">Add to cart</button>
+          </article>
+          <article class="product-card" data-id="oat-cream" data-name="Oat Cream" data-price="1000">
+            <img src="images/oatcream.webp" alt="Oat barrier moisturising cream" width="470" height="470" loading="lazy">
+            <h3>Oat Cream</h3>
+            <p class="price"><span aria-label="1000 Bangladeshi taka">৳ 1,000</span></p>
+            <button class="btn add" type="button" aria-label="Add Oat Cream to cart">Add to cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="silver testimonial-section">
+      <div class="wrap testimonial-layout">
+        <div class="testimonial-media">
+          <img src="images/purito-cream.webp" alt="MISO customer favourite skincare" width="497" height="760" loading="lazy">
+        </div>
+        <div class="testimonial-content">
+          <blockquote>“My routine takes five minutes now, and my skin feels less dry. Everything absorbs cleanly without heaviness, and my skin barrier has never felt calmer.”</blockquote>
+          <p class="author-name">Nadia Rahman</p>
+          <p class="author-role">MISO Customer &bull; Sample testimonial</p>
+          <div class="testimonial-footer">
+            <div class="mini-logos" aria-hidden="true">
+              <span class="mini-dot"></span>
+              <span class="mini-dot"></span>
+              <span class="mini-dot"></span>
+              <span class="mini-dot"></span>
+              <span class="mini-dot"></span>
+            </div>
+            <a class="link-arrow" href="#products">Meet all products <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog / Skincare Tips Cards -->
+    <section class="blog-section" id="tips">
+      <div class="wrap">
+        <div class="section-head narrow">
+          <h2>Skincare tips</h2>
+          <p>The MISO guide is the best place to read about gentle skincare habits, layering order, and daily barrier care.</p>
+        </div>
+        <div class="grid-3 blog-grid">
+          <article class="blog-card">
+            <img class="blog-thumb" src="images/purito-cream.webp" alt="Patch testing skincare" width="497" height="760" loading="lazy">
+            <div class="blog-overlay">
+              <h3>Patch test first on a small area before using</h3>
+              <a class="link-arrow" href="#routine">Read guide <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <img class="blog-thumb" src="images/mugwort.webp" alt="Skincare layering order" width="760" height="760" loading="lazy">
+            <div class="blog-overlay">
+              <h3>Keep the order: cleanse, treat, then moisturise</h3>
+              <a class="link-arrow" href="#routine">Read guide <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <img class="blog-thumb" src="images/oatcream.webp" alt="Daily sunscreen routine" width="470" height="470" loading="lazy">
+            <div class="blog-overlay">
+              <h3>Use sunscreen every morning as the last step</h3>
+              <a class="link-arrow" href="#routine">Read guide <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="silver cta-section">
+      <div class="wrap cta-inner">
+        <h2>Ready to start your daily routine?</h2>
+        <a class="btn" href="#products">Shop now <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+          <a class="logo logo-footer" href="#top" aria-label="MISO home">
+          <svg class="logo-mark" width="28" height="24" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+            <path d="M14 2C8.5 2 4 6.5 4 12c0 4.2 2.6 7.8 6.3 9.3C9.6 18.2 11 14 14 11c3 3 4.4 7.2 3.7 10.3C21.4 19.8 24 16.2 24 12c0-5.5-4.5-10-10-10Z" fill="#2E7D31"/>
+            <circle cx="14" cy="17" r="3" fill="#FFFFFF"/>
+          </svg>
+          <span>MISO</span>
+        </a>
+        <p>Copyright &copy; 2026 MISO.<br>A skincare shopping website.</p>
+        <p class="demo-note"></p>
+      </div>
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#tips">Skincare tips</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#routine">Routine guide</a></li>
+          <li><a href="#why">Why MISO</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="mailto:hello@miso.example">Contact</a></li>
+          <li><a href="#routine">Routine guide</a></li>
+          <li><a href="#products">Shipping demo</a></li>
+          <li><a href="#products">Privacy</a></li>
+          <li><a href="#why">Our approach</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Stay up to date</h3>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label class="sr-only" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe">&#10148;</button>
+        </form>
+        <p class="form-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2 id="cart-title">Your cart</h2>
+        <button class="cart-close" id="close-cart" type="button" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total"><span>Subtotal</span><strong id="cart-total">৳ 0</strong></div>
+        <button class="btn checkout-button" id="checkout-button" type="button">Checkout demo</button>
+        <p class="checkout-note" id="checkout-note" role="status">Checkout is a frontend demonstration only.</p>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
